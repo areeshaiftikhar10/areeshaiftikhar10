@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**areeshaiftikhar10/areeshaiftikhar10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Areesha Iftikhar 👋
 
-Here are some ideas to get you started:
+### Web Developer | Vibe Coder | Creative Strategist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming creative ideas into meaningful digital experiences.
+
+I use AI-assisted development and vibe coding to explore, design and build websites and application concepts.
+
+## ✨ What I Do
+
+- 🌐 Web Development
+- 🤖 AI-Assisted Development
+- 💡 Creative Strategy
+- 🎨 Digital Experience Design
+- 📚 Continuous Learning
+
+## 🚀 My Portfolio Projects
+
+- **Personal Portfolio:** My professional website.
+- **SkillSphere:** An AI-powered learning platform concept.
+- **Beyond Limits:** A motivational communication campaign concept.
+
+## 🎯 My Vision
+
+To combine technology, creativity and innovation to build useful digital experiences and inspire continuous learning.
+
+## 🤝 Let's Connect
+
+- **Email:** noorulain1142@gmail.com
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/areesha-iftikhar-b47958451/)
+
+---
+
+*Dream Big. Learn More. Achieve More.*
